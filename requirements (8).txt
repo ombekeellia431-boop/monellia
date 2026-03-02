@@ -1,3 +1,8 @@
 streamlit
 music21
 gTTS
+requests
+librosa
+numpy
+spleeder
+moviepy==1.0.3
